@@ -286,8 +286,9 @@ four company labels, five role titles, and date ranges.
   from the page. Keep it current.
 - No metadata may mention the reference site or its author.
 
-Geist is from [vercel/geist-font](https://github.com/vercel/geist-font), vendored unmodified in
-`src/fonts/` under the SIL Open Font License 1.1 (`OFL.txt`, `AUTHORS.txt`). Lower Pixel Regular is
+Geist is from [vercel/geist-font](https://github.com/vercel/geist-font), vendored in
+`src/fonts/` under the SIL Open Font License 1.1 (`OFL.txt`, `AUTHORS.txt`). The shipped Geist file is subset to Basic Latin, Latin-1, and common
+punctuation (70KB to 25KB, weight axis kept) with `pyftsubset`. Lower Pixel Regular is
 by IbraCreative, from [1001Fonts](https://www.1001fonts.com/lower-pixel-font.html), under the
 [1001Fonts Free For Personal Use License](https://www.1001fonts.com/licenses/ffp.html). That license
 allows font format conversion and web embedding for personal use. The full 210-glyph font is

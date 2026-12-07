@@ -43,7 +43,8 @@ Pushing to `main` deploys. There is no local deploy step.
   domain route for `www.alib.au`. The apex `alib.au` redirects to `https://www.alib.au`.
   The site is served from the domain root, so there is no `basePath` or `assetPrefix`.
 - `public/_headers` sets `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, and
-  `Permissions-Policy`, plus long immutable caching for `/_next/static/*`. There is no CSP on purpose,
+  `Permissions-Policy`, plus long immutable caching for `/_next/static/*` and a one week cache for logos, the favicon,
+  and `og.png`. There is no CSP on purpose,
   because Next and next-themes inject inline scripts.
 - Markdown for Agents without a paid plan: the Worker runs only for `/`. With
   `Accept: text/markdown` it returns `out/index.md` as `text/markdown` with `Vary: Accept` and an

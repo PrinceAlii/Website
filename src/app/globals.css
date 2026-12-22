@@ -59,6 +59,47 @@
 	}
 }
 
+@layer components {
+	.link-target {
+		display: inline-flex;
+		min-width: 44px;
+		min-height: 44px;
+		align-items: center;
+	}
+
+	.profile-name {
+		min-width: 0;
+		overflow-wrap: anywhere;
+	}
+}
+
+/* A narrow column can also result from a larger browser font preference. */
+@container (width < 17rem) {
+	.profile-name {
+		font-size: min(1.5rem, 9vw);
+	}
+
+	.experience-employer {
+		column-gap: 16px;
+	}
+
+	.experience-details {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.experience-position {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.experience-date {
+		grid-column: 1;
+		grid-row: 3;
+		white-space: normal;
+		overflow-wrap: anywhere;
+	}
+}
+
 @media (prefers-reduced-motion: reduce) {
 	*,
 	::before,

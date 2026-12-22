@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 import { mutedLink } from "@/components/link-style";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -13,7 +12,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
 	return (
 		<>
-			<header className="mb-16 flex h-12 items-center justify-end">
+			<header className="mb-16 flex h-[48px] items-center justify-end">
 				<ThemeToggle />
 			</header>
 			<h1 className="font-paper text-[min(38vw,12rem)] leading-none font-semibold tracking-tight text-gray-900 dark:text-gray-100">
@@ -22,9 +21,9 @@ export default function NotFound() {
 			<p className="font-pixel mt-6 mb-4 text-gray-600 dark:text-gray-400">
 				I’m sorry, that page is in another castle!
 			</p>
-			<Link href="/" className={`text-sm font-semibold ${mutedLink}`}>
+			<a href="/" className={`link-target text-sm font-semibold ${mutedLink}`}>
 				Back home
-			</Link>
+			</a>
 		</>
 	);
 }

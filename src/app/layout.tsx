@@ -118,7 +118,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
 					}}
 				/>
 				<ThemeProvider attribute="class" storageKey="theme">
-					<main className="mx-auto min-h-screen max-w-2xl px-6 py-24 sm:px-8">{children}</main>
+					<main className="@container mx-auto min-h-screen max-w-2xl px-[24px] py-24 sm:px-[32px]">
+						{children}
+					</main>
 				</ThemeProvider>
 			</body>
 		</html>

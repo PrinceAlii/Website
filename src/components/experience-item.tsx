@@ -18,25 +18,23 @@ export function ExperienceItem({ experience }: { experience: Experience }) {
 		const last = experience.positions.length - 1;
 		return (
 			<li>
-				<div className="flex h-11 items-center gap-4">
-					<div className="flex h-11 w-12 shrink-0 items-center justify-center">
+				<div className="experience-employer flex min-h-11 items-center gap-4">
+					<div className="flex h-11 w-[48px] shrink-0 items-center justify-center">
 						<CompanyLogo kind={experience.logo} />
 					</div>
-					<h3 className="font-medium leading-6 text-gray-900 dark:text-gray-100">
+					<h3 className="min-w-0 font-medium leading-6 text-gray-900 [overflow-wrap:anywhere] dark:text-gray-100">
 						{/* The full name needs about 228px at 16px, which fits from 360px up. Below that it wraps. */}
 						<span className="min-[360px]:hidden">
 							{experience.shortCompany ?? experience.company}
 						</span>
-						<span className="hidden whitespace-nowrap min-[360px]:inline">
-							{experience.company}
-						</span>
+						<span className="hidden min-[360px]:inline">{experience.company}</span>
 					</h3>
 				</div>
-				<ol className="mt-3 flex flex-col gap-4">
+				<ol className="mt-3 flex flex-col gap-[16px]">
 					{experience.positions.map((position, index) => (
 						<li
 							key={position.startDate}
-							className="relative grid grid-cols-[48px_minmax(0,1fr)] items-center gap-x-4"
+							className="relative grid grid-cols-[48px_minmax(0,1fr)] items-center gap-x-[16px]"
 						>
 							{index < last && (
 								<span
@@ -52,13 +50,13 @@ export function ExperienceItem({ experience }: { experience: Experience }) {
 							)}
 							<span
 								aria-hidden="true"
-								className="absolute top-1/2 left-5 size-2 -translate-y-1/2 rounded-full bg-gray-400 dark:bg-gray-500"
+								className="absolute top-1/2 left-[20px] size-[8px] -translate-y-1/2 rounded-full bg-gray-400 dark:bg-gray-500"
 							/>
-							<div className="col-start-2 flex min-w-0 items-center justify-between gap-2">
-								<p className="min-w-0 flex-1 text-sm leading-5 font-medium text-gray-900 dark:text-gray-100">
+							<div className="experience-position col-start-2 flex min-w-0 items-center justify-between gap-x-2">
+								<p className="min-w-0 flex-1 text-sm leading-5 font-medium text-gray-900 [overflow-wrap:anywhere] dark:text-gray-100">
 									{position.role}
 								</p>
-								<p className="shrink-0 whitespace-nowrap text-sm leading-5 text-gray-500">
+								<p className="experience-date shrink-0 whitespace-nowrap text-sm leading-5 text-gray-500">
 									{formatPeriod(position)}
 								</p>
 							</div>
@@ -75,18 +73,18 @@ export function ExperienceItem({ experience }: { experience: Experience }) {
 	}
 
 	return (
-		<li className="flex items-center gap-4 py-0.5">
-			<div className="flex h-11 w-12 shrink-0 items-center justify-center">
+		<li className="experience-employer flex items-center gap-4 py-0.5">
+			<div className="flex h-11 w-[48px] shrink-0 items-center justify-center">
 				<CompanyLogo kind={experience.logo} />
 			</div>
-			<div className="grid min-w-0 flex-1 grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2">
+			<div className="experience-details grid min-w-0 flex-1 grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 [overflow-wrap:anywhere]">
 				<h3 className="col-start-1 row-start-1 font-medium text-gray-900 dark:text-gray-100">
 					{companyName}
 				</h3>
 				<p className="col-span-2 row-start-2 text-sm text-gray-600 sm:col-span-1 dark:text-gray-400">
 					{position.role}
 				</p>
-				<p className="col-start-2 row-start-1 text-sm text-gray-500 sm:row-span-2">
+				<p className="experience-date col-start-2 row-start-1 text-sm text-gray-500 sm:row-span-2">
 					{formatPeriod(position)}
 				</p>
 			</div>

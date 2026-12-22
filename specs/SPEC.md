@@ -26,6 +26,7 @@ Deliberate differences from the reference:
 
 - Ali's longer name uses fluid type sizing (section 3) and phones use short company labels (section 5).
   The reference uses a fixed 48px name.
+- The homepage link text starts 24px below the header at the default text size.
 - The reference always shows a moon icon. This site shows a sun in dark mode.
 - The reference name flip animation is not used. The name is static.
 - Ali has four experience rows. The ABS row holds two positions (section 5). This must not change the
@@ -36,9 +37,9 @@ Deliberate differences from the reference:
 ```
 96px top padding
 Ali Bonagdaran                          moon/sun    header, 48px
-64px
-LinkedIn  GitHub  Contact                           link row, 20px
-80px
+12px
+LinkedIn  GitHub  Contact                           link targets, 44px
+68px
 EXPERIENCE                                          label, 20px
 24px
 [logo]  Company                                    ABS header, 44px
@@ -61,13 +62,13 @@ EXPERIENCE                                          label, 20px
 | --- | ---: | ---: | ---: | ---: |
 | Header | 416 | 96 | 608 | 48 |
 | Name | 416 | 96 | 390.44 | 48 |
-| Link row | 416 | 208 | 608 | 20 |
-| `EXPERIENCE` | 416 | 308 | 608 | 20 |
-| Rows 1 to 4 | 416 | 352, 488, 560, 632 | 608 | 112, 48, 48, 48 |
+| Link row | 416 | 156 | 608 | 44 |
+| `EXPERIENCE` | 416 | 268 | 608 | 20 |
+| Rows 1 to 4 | 416 | 312, 448, 520, 592 | 608 | 112, 48, 48, 48 |
 | Single-position text block (rows 2 to 4) | 480 | row top + 2 | - | - |
-| ABS logo center | 440 | 374 | - | - |
-| ABS dot centers | 440 | 418 and 454 | - | - |
-| ABS dates | right edge 1024 | center y 418 and 454 | - | 20 each |
+| ABS logo center | 440 | 334 | - | - |
+| ABS dot centers | 440 | 378 and 414 | - | - |
+| ABS dates | right edge 1024 | center y 378 and 414 | - | 20 each |
 
 ABS row (row 1) is 112px when both roles fit on one line: a 44px header, 12px, then two 20px
 positions with 16px between them. The group grows when a role wraps on a narrow viewport. Logo center
@@ -87,14 +88,14 @@ and company center line up, and each dot centers on its role text block (see sec
 | --- | ---: | ---: | ---: | ---: |
 | Header | 24 | 96 | 342 | 48 |
 | Name | 24 | 104.39 | 253.78 | 31.20 |
-| Link row | 24 | 208 | 342 | 20 |
-| `EXPERIENCE` | 24 | 308 | 342 | 20 |
-| Rows 1 to 4 | 24 | 352, 508, 580, 652 | 342 | 132, 48, 48, 48 |
-| ABS header (row 1) | 24 | 352 | 342 | 44 |
-| ABS logo (row 1) | 24 | 352 (center y 374) | 48 | 44 |
-| ABS dots (row 1) | center x 48 | 428 and 474 | 8 | 8 each |
-| ABS role text area (row 1) | 88 | 408 and 464 | 278 | 40 and 20 |
-| ABS dates (row 1) | right edge 366 | center y 428 and 474 | - | 20 each |
+| Link row | 24 | 156 | 342 | 44 |
+| `EXPERIENCE` | 24 | 268 | 342 | 20 |
+| Rows 1 to 4 | 24 | 312, 468, 540, 612 | 342 | 132, 48, 48, 48 |
+| ABS header (row 1) | 24 | 312 | 342 | 44 |
+| ABS logo (row 1) | 24 | 312 (center y 334) | 48 | 44 |
+| ABS dots (row 1) | center x 48 | 388 and 434 | 8 | 8 each |
+| ABS role text area (row 1) | 88 | 368 and 424 | 278 | 40 and 20 |
+| ABS dates (row 1) | right edge 366 | center y 388 and 434 | - | 20 each |
 | Logo slot (rows 2 to 4) | 24 | row top + 2 | 48 | 44 |
 | Text block (rows 2 to 4) | 88 | row top + 2 | 278 | - |
 
@@ -104,31 +105,34 @@ and company center line up, and each dot centers on its role text block (see sec
 | --- | ---: | ---: | ---: | ---: |
 | Header | 24 | 96 | 272 | 48 |
 | Name | 24 | 107.20 | 208.23 | 25.59 |
-| Link row | 24 to 212.68 | 208 | - | 20 |
-| Rows 1 to 4 | 24 | 352, 528, 600, 692 | 272 | 152, 48, 68, 48 |
+| Link row | 24 | 156 | 272 | 44 |
+| `EXPERIENCE` | 24 | 268 | 272 | 20 |
+| Rows 1 to 4 | 24 | 312, 488, 560, 652 | 272 | 152, 48, 68, 48 |
 | Text block | 88 | row top + 2 | 208 | - |
-| ABS positions (row 1) | 88 | 408 and 484 | 208 | 60 and 20 |
-| ABS dots (row 1) | center x 48 | 438 and 494 | 8 | 8 each |
-| ABS dates (row 1) | right edge 296 | center y 438 and 494 | - | 20 each |
+| ABS positions (row 1) | 88 | 368 and 444 | 208 | 60 and 20 |
+| ABS dots (row 1) | center x 48 | 398 and 454 | 8 | 8 each |
+| ABS dates (row 1) | right edge 296 | center y 398 and 454 | - | 20 each |
 
 `document.documentElement.scrollWidth` equals the viewport width at 320, 390, 768, and 1440.
+The tables assume a 16px browser font default. Below a 17rem-wide content column, the name can
+wrap and experience dates sit below their roles. The link row wraps as needed.
 
 ## 3. Header
 
-- Flex, `align-items: center`, `justify-content: space-between`, height 48px (`h-12`), margin-bottom
-  64px (`mb-16`). It stays 48px at every width.
+- Flex, `align-items: center`, `justify-content: space-between`, minimum height 48px, and 12px to the
+  link hit area. At the default text size, the header is 48px and link text starts 24px below it.
 - Name: Paper Mono, weight 400, `line-height: 1`, `tracking-tight` (-0.025em), and
   `min(8vw, 3rem)`. That gives 48px at 768 and up, 31.2px at 390, and 25.6px at 320. It stays on one
   line with at least 8px between the name and the toggle. No `aria-label`, hover state, or animation.
-- Theme toggle: one icon button, 8px padding, 20 × 20 icon (36px slot), vertically centered,
+- Theme toggle: one 44 × 44px button with a centered 20 × 20px icon, vertically centered,
   `aria-label="Toggle theme"`, pointer cursor. Moon outline (`stroke-width: 1.5`) in light mode, sun
   outline in dark mode.
 
 ## 4. Links and label
 
-- Link row: flex, `flex-wrap: wrap` as a safety net only, 16px gap, margin-bottom 80px (`mb-20`). All
-  three links fit on one line at every supported width.
-- Links: Geist Sans 14px/20px, weight 600, secondary text color, primary on hover. No separators,
+- Link row: flex, `flex-wrap: wrap` as a safety net only, 16px column gap, 8px row gap, and 68px below the hit areas.
+  The three links fit on one line at every supported width at the default text size.
+- Each link has a hit area of at least 44 × 44px. Links: Geist Sans 14px/20px, weight 600, secondary text color, primary on hover. No separators,
   icons, arrows, underlines, pills, or button chrome.
 - `Experience` label: the only `h2`, rendered uppercase by CSS. Geist Sans 14px/20px, weight 500,
   `tracking-wider` (0.7px), muted color in both themes, margin-bottom 24px. The list uses
@@ -323,7 +327,7 @@ main page, in both themes. From top to bottom:
   desktop, about 122px at 320), `line-height: 1`, tight tracking, primary text color.
 - `I’m sorry, that page is in another castle!` sits 24px below in Lower Pixel 16px/24px, secondary
   color. It stays on one line from 390px up and wraps to two lines at 320px.
-- 16px below: the `Back home` link to `/`, styled like the profile links.
+- 16px below: the `Back home` link to `/`, with the same minimum target size as the profile links.
 
 No link row, images, or animation. The toggle uses the same theme setting and behavior as the main
 page. It builds to `/_not-found` and is served as `out/404.html`.

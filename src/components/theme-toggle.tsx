@@ -40,10 +40,10 @@ export function ThemeToggle() {
 			type="button"
 			onClick={toggle}
 			aria-label="Toggle theme"
-			className={`cursor-pointer p-2 ${mutedLink}`}
+			className={`grid size-[44px] shrink-0 cursor-pointer place-items-center ${mutedLink}`}
 		>
-			<Icon path={MOON} className="h-5 w-5 dark:hidden" />
-			<Icon path={SUN} className="hidden h-5 w-5 dark:block" />
+			<Icon path={MOON} className="size-[20px] dark:hidden" />
+			<Icon path={SUN} className="hidden size-[20px] dark:block" />
 		</button>
 	);
 }

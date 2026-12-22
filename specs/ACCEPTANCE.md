@@ -26,7 +26,10 @@ At 1440, 768, 390, and 320 wide, 1000 tall:
 - [ ] Every position and size in the section 2 tables matches.
 - [ ] `scrollWidth` equals the viewport width.
 - [ ] The header is 48px and the Paper Mono name does not wrap or touch the theme toggle.
-- [ ] The three links stay on one line.
+- [ ] At the default text size, the link text stays on one line 24px below the header.
+- [ ] Interactive controls have at least a 44 × 44px hit area.
+- [ ] With the browser default font size doubled, both pages fit the viewport. Links can wrap and
+      experience dates stack when the content column is narrow.
 - [ ] 768 and 1440 show full company names and dates in the right column. No phone label is visible.
 - [ ] 390 and 320 show the phone labels, with each date right-aligned on the company line and never
       overlapping it. Roles use the full text width.

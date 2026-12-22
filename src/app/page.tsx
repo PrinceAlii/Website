@@ -7,20 +7,23 @@ import { profile } from "@/data/profile";
 export default function Home() {
 	return (
 		<>
-			<header className="mb-16 flex h-12 items-center justify-between gap-2">
-				<h1 className="font-paper text-[min(8vw,3rem)] whitespace-nowrap leading-none tracking-tight">
+			<header className="mb-3 flex min-h-[48px] items-center justify-between gap-[8px]">
+				<h1 className="profile-name font-paper text-[min(8vw,3rem)] leading-none tracking-tight">
 					{profile.name}
 				</h1>
 				<ThemeToggle />
 			</header>
 
-			<section aria-label="Links" className="mb-20 flex flex-wrap gap-4 text-sm font-semibold">
+			<section
+				aria-label="Links"
+				className="mb-[68px] flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold"
+			>
 				{profile.links.map((link) => (
 					<a
 						key={link.label}
 						href={link.href}
 						{...(link.newTab && { target: "_blank", rel: "noopener noreferrer" })}
-						className={mutedLink}
+						className={`link-target ${mutedLink}`}
 					>
 						{link.label}
 					</a>

@@ -16,7 +16,7 @@ export default function Home() {
 
 			<section
 				aria-label="Links"
-				className="mb-[68px] flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold"
+				className="mb-[36px] flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold"
 			>
 				{profile.links.map((link) => (
 					<a

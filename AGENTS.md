@@ -26,7 +26,8 @@ When sources disagree, this order wins:
 Structure:
 
 - Header: the name and the theme toggle. Nothing else.
-- The link text starts 24px below the homepage header at the default text size.
+- At the default text size, the link text starts 24px below the homepage header and the
+  Experience label starts 48px after the link text line.
 - Exactly three links, in this order: `LinkedIn`, `GitHub`, `Contact`. `Contact` is a
   same-tab `mailto:` link and the only email entry point. The other three open in a new tab. Never
   print the email address as page text.

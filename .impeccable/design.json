@@ -235,7 +235,7 @@
 		],
 		"dos": [
 			"Do keep every text color to the three steps: Ink/Frost, Slate/Steel, Ash.",
-			"Do keep the 96 / 64 / 80 / 24px rhythm and 48px rows when adding anything.",
+			"Keep 48px between the link text line and Experience label at the default text size.",
 			"Do check both themes at 320, 390, 768, and 1440px for every change.",
 			"Do keep logos grayscale and tune brightness per mark so they read at a similar weight.",
 			"Do keep the visible focus outline on every interactive element."

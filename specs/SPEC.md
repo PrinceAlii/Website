@@ -39,7 +39,7 @@ Deliberate differences from the reference:
 Ali Bonagdaran                          moon/sun    header, 48px
 12px
 LinkedIn  GitHub  Contact                           link targets, 44px
-68px
+36px
 EXPERIENCE                                          label, 20px
 24px
 [logo]  Company                                    ABS header, 44px
@@ -63,12 +63,12 @@ EXPERIENCE                                          label, 20px
 | Header | 416 | 96 | 608 | 48 |
 | Name | 416 | 96 | 390.44 | 48 |
 | Link row | 416 | 156 | 608 | 44 |
-| `EXPERIENCE` | 416 | 268 | 608 | 20 |
-| Rows 1 to 4 | 416 | 312, 448, 520, 592 | 608 | 112, 48, 48, 48 |
+| `EXPERIENCE` | 416 | 236 | 608 | 20 |
+| Rows 1 to 4 | 416 | 280, 416, 488, 560 | 608 | 112, 48, 48, 48 |
 | Single-position text block (rows 2 to 4) | 480 | row top + 2 | - | - |
-| ABS logo center | 440 | 334 | - | - |
-| ABS dot centers | 440 | 378 and 414 | - | - |
-| ABS dates | right edge 1024 | center y 378 and 414 | - | 20 each |
+| ABS logo center | 440 | 302 | - | - |
+| ABS dot centers | 440 | 346 and 382 | - | - |
+| ABS dates | right edge 1024 | center y 346 and 382 | - | 20 each |
 
 ABS row (row 1) is 112px when both roles fit on one line: a 44px header, 12px, then two 20px
 positions with 16px between them. The group grows when a role wraps on a narrow viewport. Logo center
@@ -89,13 +89,13 @@ and company center line up, and each dot centers on its role text block (see sec
 | Header | 24 | 96 | 342 | 48 |
 | Name | 24 | 104.39 | 253.78 | 31.20 |
 | Link row | 24 | 156 | 342 | 44 |
-| `EXPERIENCE` | 24 | 268 | 342 | 20 |
-| Rows 1 to 4 | 24 | 312, 468, 540, 612 | 342 | 132, 48, 48, 48 |
-| ABS header (row 1) | 24 | 312 | 342 | 44 |
-| ABS logo (row 1) | 24 | 312 (center y 334) | 48 | 44 |
-| ABS dots (row 1) | center x 48 | 388 and 434 | 8 | 8 each |
-| ABS role text area (row 1) | 88 | 368 and 424 | 278 | 40 and 20 |
-| ABS dates (row 1) | right edge 366 | center y 388 and 434 | - | 20 each |
+| `EXPERIENCE` | 24 | 236 | 342 | 20 |
+| Rows 1 to 4 | 24 | 280, 436, 508, 580 | 342 | 132, 48, 48, 48 |
+| ABS header (row 1) | 24 | 280 | 342 | 44 |
+| ABS logo (row 1) | 24 | 280 (center y 302) | 48 | 44 |
+| ABS dots (row 1) | center x 48 | 356 and 402 | 8 | 8 each |
+| ABS role text area (row 1) | 88 | 336 and 392 | 278 | 40 and 20 |
+| ABS dates (row 1) | right edge 366 | center y 356 and 402 | - | 20 each |
 | Logo slot (rows 2 to 4) | 24 | row top + 2 | 48 | 44 |
 | Text block (rows 2 to 4) | 88 | row top + 2 | 278 | - |
 
@@ -106,12 +106,12 @@ and company center line up, and each dot centers on its role text block (see sec
 | Header | 24 | 96 | 272 | 48 |
 | Name | 24 | 107.20 | 208.23 | 25.59 |
 | Link row | 24 | 156 | 272 | 44 |
-| `EXPERIENCE` | 24 | 268 | 272 | 20 |
-| Rows 1 to 4 | 24 | 312, 488, 560, 652 | 272 | 152, 48, 68, 48 |
+| `EXPERIENCE` | 24 | 236 | 272 | 20 |
+| Rows 1 to 4 | 24 | 280, 456, 528, 620 | 272 | 152, 48, 68, 48 |
 | Text block | 88 | row top + 2 | 208 | - |
-| ABS positions (row 1) | 88 | 368 and 444 | 208 | 60 and 20 |
-| ABS dots (row 1) | center x 48 | 398 and 454 | 8 | 8 each |
-| ABS dates (row 1) | right edge 296 | center y 398 and 454 | - | 20 each |
+| ABS positions (row 1) | 88 | 336 and 412 | 208 | 60 and 20 |
+| ABS dots (row 1) | center x 48 | 366 and 422 | 8 | 8 each |
+| ABS dates (row 1) | right edge 296 | center y 366 and 422 | - | 20 each |
 
 `document.documentElement.scrollWidth` equals the viewport width at 320, 390, 768, and 1440.
 The tables assume a 16px browser font default. Below a 17rem-wide content column, the name can
@@ -130,7 +130,7 @@ wrap and experience dates sit below their roles. The link row wraps as needed.
 
 ## 4. Links and label
 
-- Link row: flex, `flex-wrap: wrap` as a safety net only, 16px column gap, 8px row gap, and 68px below the hit areas.
+- Link row: flex, `flex-wrap: wrap` as a safety net only, 16px column gap, 8px row gap, and 36px below the hit areas.
   The three links fit on one line at every supported width at the default text size.
 - Each link has a hit area of at least 44 × 44px. Links: Geist Sans 14px/20px, weight 600, secondary text color, primary on hover. No separators,
   icons, arrows, underlines, pills, or button chrome.

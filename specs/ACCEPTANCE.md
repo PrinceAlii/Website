@@ -26,7 +26,8 @@ At 1440, 768, 390, and 320 wide, 1000 tall:
 - [ ] Every position and size in the section 2 tables matches.
 - [ ] `scrollWidth` equals the viewport width.
 - [ ] The header is 48px and the Paper Mono name does not wrap or touch the theme toggle.
-- [ ] At the default text size, the link text stays on one line 24px below the header.
+- [ ] At the default text size, the link text stays on one line 24px below the header. The Experience
+      label starts 48px after that line.
 - [ ] Interactive controls have at least a 44 × 44px hit area.
 - [ ] With the browser default font size doubled, both pages fit the viewport. Links can wrap and
       experience dates stack when the content column is narrow.

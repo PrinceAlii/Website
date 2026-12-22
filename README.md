@@ -62,8 +62,8 @@ Pushing to `main` deploys. There is no local deploy step.
 - Lower Pixel Regular by IbraCreative, from
   [1001Fonts](https://www.1001fonts.com/lower-pixel-font.html), under the 1001Fonts Free For
   Personal Use License.
-- The 404 numeral uses a subset of Source Serif 4 by Adobe, under the SIL Open Font License 1.1
-  (`src/fonts/OFL-SourceSerif.md`).
+- The name and 404 numeral use [Paper Mono](https://paper.design/mono) under the SIL Open Font
+  License 1.1 (`src/fonts/OFL-PaperMono.txt`).
 - Employer logos are trademarks of their owners, used only to identify Ali's work history. Sources
   are listed in `specs/SPEC.md`.
 - Site content and code © Ali Bonagdaran.

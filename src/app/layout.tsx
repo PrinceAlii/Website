@@ -14,11 +14,21 @@ const geistSans = localFont({
 	fallback: ["Arial", "sans-serif"],
 });
 
+const paperMono = localFont({
+	src: "../fonts/PaperMono-Variable.woff2",
+	variable: "--font-paper-mono",
+	weight: "100 800",
+	display: "swap",
+	adjustFontFallback: false,
+	fallback: ["monospace"],
+});
+
 const lowerPixel = localFont({
 	src: "../fonts/LowerPixel-Regular.woff2",
 	variable: "--font-lower-pixel",
 	weight: "400",
 	display: "swap",
+	preload: false,
 	fallback: ["ui-monospace", "monospace"],
 });
 
@@ -96,7 +106,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
 	return (
 		<html
 			lang="en"
-			className={`${geistSans.variable} ${lowerPixel.variable}`}
+			className={`${geistSans.variable} ${paperMono.variable} ${lowerPixel.variable}`}
 			suppressHydrationWarning
 		>
 			<body className="antialiased">

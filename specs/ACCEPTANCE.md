@@ -25,7 +25,7 @@ At 1440, 768, 390, and 320 wide, 1000 tall:
 
 - [ ] Every position and size in the section 2 tables matches.
 - [ ] `scrollWidth` equals the viewport width.
-- [ ] The header is 48px and the name does not wrap.
+- [ ] The header is 48px and the Paper Mono name does not wrap or touch the theme toggle.
 - [ ] The three links stay on one line.
 - [ ] 768 and 1440 show full company names and dates in the right column. No phone label is visible.
 - [ ] 390 and 320 show the phone labels, with each date right-aligned on the company line and never
@@ -74,8 +74,8 @@ At 1440, 768, 390, and 320 wide, 1000 tall:
 
 ## 404 page (section 11)
 
-- [ ] An unknown URL shows a Source Serif `404`, a Lower Pixel castle message, and `Back home`.
-- [ ] Lower Pixel is served as a local WOFF2 asset. The page makes no third-party font request.
+- [ ] An unknown URL shows a Paper Mono `404`, a Lower Pixel castle message, and `Back home`.
+- [ ] Paper Mono and Lower Pixel are served as local WOFF2 assets. The page makes no third-party font request.
 - [ ] It matches the main page in both themes and has no horizontal scroll at the four viewports.
 
 ## Build and deployment

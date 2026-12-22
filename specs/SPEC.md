@@ -24,7 +24,7 @@ state. Captures are 1000px tall because of `min-h-screen`.
 
 Deliberate differences from the reference:
 
-- Ali's longer name uses a phone clamp (section 3) and phones use short company labels (section 5).
+- Ali's longer name uses fluid type sizing (section 3) and phones use short company labels (section 5).
   The reference uses a fixed 48px name.
 - The reference always shows a moon icon. This site shows a sun in dark mode.
 - The reference name flip animation is not used. The name is static.
@@ -60,7 +60,7 @@ EXPERIENCE                                          label, 20px
 | Element | x | y | width | height |
 | --- | ---: | ---: | ---: | ---: |
 | Header | 416 | 96 | 608 | 48 |
-| Name | 416 | 96 | 341.81 | 48 |
+| Name | 416 | 96 | 390.44 | 48 |
 | Link row | 416 | 208 | 608 | 20 |
 | `EXPERIENCE` | 416 | 308 | 608 | 20 |
 | Rows 1 to 4 | 416 | 352, 488, 560, 632 | 608 | 112, 48, 48, 48 |
@@ -79,14 +79,14 @@ and company center line up, and each dot centers on its role text block (see sec
 | GitHub | 488.9 | 45.97 |
 | Contact | 550.87 | 53.8 |
 
-768px: same as desktop inside the 672px column. Name 48px, 341.81px wide.
+768px: same as desktop inside the 672px column. Name 48px, 390.44px wide.
 
 390px viewport (content `x=24`, 342px wide):
 
 | Element | x | y | width | height |
 | --- | ---: | ---: | ---: | ---: |
 | Header | 24 | 96 | 342 | 48 |
-| Name | 24 | 102.06 | 255.51 | 35.88 |
+| Name | 24 | 104.39 | 253.78 | 31.20 |
 | Link row | 24 | 208 | 342 | 20 |
 | `EXPERIENCE` | 24 | 308 | 342 | 20 |
 | Rows 1 to 4 | 24 | 352, 508, 580, 652 | 342 | 132, 48, 48, 48 |
@@ -103,7 +103,7 @@ and company center line up, and each dot centers on its role text block (see sec
 | Element | x | y | width | height |
 | --- | ---: | ---: | ---: | ---: |
 | Header | 24 | 96 | 272 | 48 |
-| Name | 24 | 105.28 | 209.65 | 29.44 |
+| Name | 24 | 107.20 | 208.23 | 25.59 |
 | Link row | 24 to 212.68 | 208 | - | 20 |
 | Rows 1 to 4 | 24 | 352, 528, 600, 692 | 272 | 152, 48, 68, 48 |
 | Text block | 88 | row top + 2 | 208 | - |
@@ -117,10 +117,9 @@ and company center line up, and each dot centers on its role text block (see sec
 
 - Flex, `align-items: center`, `justify-content: space-between`, height 48px (`h-12`), margin-bottom
   64px (`mb-16`). It stays 48px at every width.
-- Name: Lower Pixel Regular, weight 400, `line-height: 1`, `tracking-tight` (-0.025em, -1.2px at
-  48px), font size `clamp(1.75rem, 9.2vw, 3rem)`. That gives 48px at 768 and up, 35.88px at 390, and
-  29.44px at 320. It never wraps and never causes horizontal scroll. No `aria-label`, no extra layers,
-  no hover state, default cursor.
+- Name: Paper Mono, weight 400, `line-height: 1`, `tracking-tight` (-0.025em), and
+  `min(8vw, 3rem)`. That gives 48px at 768 and up, 31.2px at 390, and 25.6px at 320. It stays on one
+  line with at least 8px between the name and the toggle. No `aria-label`, hover state, or animation.
 - Theme toggle: one icon button, 8px padding, 20 × 20 icon (36px slot), vertically centered,
   `aria-label="Toggle theme"`, pointer cursor. Moon outline (`stroke-width: 1.5`) in light mode, sun
   outline in dark mode.
@@ -212,7 +211,7 @@ owners, identify employers only, and do not imply endorsement.
 | Background | `#ffffff` | `#000000` |
 | Primary text, focus outline, link and toggle hover | `#101828` | `#f3f4f6` |
 | Secondary text (roles, links, toggle) | `#4a5565` | `#99a1af` |
-| Muted text (dates, label) | `#6a7282` | `#6a7282` |
+| Muted text (dates, label) | `#6a7282` | `#707786` |
 | Text selection background | `#bfdbfe` | `#365f8b` |
 | Text selection foreground | `#101828` | `#f3f4f6` |
 
@@ -297,15 +296,13 @@ noncommercial site only. All fonts use `next/font/local`, so clients download th
 
 | File | Variable | Use |
 | --- | --- | --- |
-| `Geist-Variable.woff2` | `--font-geist-sans` | All text except the name and 404 message |
-| `LowerPixel-Regular.woff2` | `--font-lower-pixel` | The name and 404 message, weight 400 |
-| `Serif404-Semibold.woff2` | none (class on the `h1`) | The 404 numeral only |
+| `Geist-Variable.woff2` | `--font-geist-sans` | Body, labels, and links |
+| `LowerPixel-Regular.woff2` | `--font-lower-pixel` | 404 message, weight 400 |
+| `PaperMono-Variable.woff2` | `--font-paper-mono` | Name, weight 400, and 404 numeral, weight 600 |
 
-`Serif404-Semibold.woff2` is Source Serif 4 Semibold (opsz 60) from Google Fonts, subset to the
-glyphs `0` and `4` (1.4 KB). It stands in for Larish Neue Semibold, which is paid. Adobe reserves the
-name "Source" under the SIL Open Font License, so the subset uses a different name. License:
-`src/fonts/OFL-SourceSerif.md`. It is not preloaded, so only the 404 page downloads it. To add more
-characters, download a new subset with `&text=` set to every character needed.
+[Paper Mono v1.0](https://github.com/paper-design/paper-mono/releases) uses the original variable
+WOFF2 under the SIL Open Font License 1.1 (`src/fonts/OFL-PaperMono.txt`). Only the 404 page
+uses Lower Pixel, so it is not preloaded.
 
 ## 10. Accessibility
 
@@ -322,8 +319,8 @@ characters, download a new subset with `&text=` set to every character needed.
 main page, in both themes. From top to bottom:
 
 - A 48px header with the shared theme toggle aligned right, followed by 64px of space.
-- `404` as the `h1`, in `Serif404-Semibold` (section 9), `clamp(8rem, 42vw, 12rem)` (192px on
-  desktop, about 134px at 320), `line-height: 1`, tight tracking, primary text color.
+- `404` as the `h1`, in Paper Mono Semibold (section 9), `min(38vw, 12rem)` (192px on
+  desktop, about 122px at 320), `line-height: 1`, tight tracking, primary text color.
 - `I’m sorry, that page is in another castle!` sits 24px below in Lower Pixel 16px/24px, secondary
   color. It stays on one line from 390px up and wraps to two lines at 320px.
 - 16px below: the `Back home` link to `/`, styled like the profile links.

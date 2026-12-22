@@ -7,8 +7,8 @@ import { profile } from "@/data/profile";
 export default function Home() {
 	return (
 		<>
-			<header className="mb-16 flex h-12 items-center justify-between">
-				<h1 className="font-pixel text-[clamp(1.75rem,9.2vw,3rem)] leading-none tracking-tight">
+			<header className="mb-16 flex h-12 items-center justify-between gap-2">
+				<h1 className="font-paper text-[min(8vw,3rem)] whitespace-nowrap leading-none tracking-tight">
 					{profile.name}
 				</h1>
 				<ThemeToggle />

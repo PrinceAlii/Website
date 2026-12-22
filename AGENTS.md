@@ -36,8 +36,8 @@ Structure:
 - Education, skills, achievements, and highlights stay as data only. Do not render them to make the
   site look complete. A new section is a product decision: stop and ask.
 - The 404 page includes the shared theme toggle in a 48px header, aligned to the right.
-- The name is a plain, static, selectable server-rendered `h1` in Lower Pixel. The 404 message uses
-  Lower Pixel too. Nothing moves except the theme switch and hover colors.
+- The name is a plain, static, selectable server-rendered `h1` in Paper Mono. The 404 numeral also uses
+  Paper Mono. The 404 message uses Lower Pixel. Nothing moves except the theme switch and hover colors.
 - Keep both light and dark themes working.
 
 Content:
@@ -104,7 +104,8 @@ These rules cover page text, code comments, docs, errors, commit messages, PRs, 
 - Section label: keep the visible heading as `Experience` in the page and `/index.md`.
 - Selection highlight: use the blue selection colors in `specs/SPEC.md` and keep both selected-text
   foregrounds above WCAG AA contrast.
-- Lower Pixel: use the local WOFF2 font for the name and 404 message only. It is licensed for
+- Paper Mono: use the local variable WOFF2 for the name and 404 numeral. Keep its OFL with it.
+- Lower Pixel: use the local WOFF2 font for the 404 message only. It is licensed for
   personal use, so do not use it for commercial work without written permission. Do not subset or
   alter it. WOFF2 format conversion is allowed by the license.
 - Theme: keep the `next-themes` class strategy, system default, and `theme` storage key.

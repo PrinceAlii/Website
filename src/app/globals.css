@@ -13,6 +13,7 @@
 
 @theme inline {
 	--font-pixel: var(--font-lower-pixel);
+	--font-paper: var(--font-paper-mono);
 	--default-font-family: var(--font-geist-sans);
 }
 
@@ -23,6 +24,7 @@
 	}
 
 	.dark {
+		--color-gray-500: #707786;
 		--selection-foreground: #f3f4f6;
 		--selection-background: #365f8b;
 	}

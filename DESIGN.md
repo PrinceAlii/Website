@@ -74,7 +74,7 @@ components:
 **Creative North Star: "The Calling Card"**
 
 The site is a calling card: small, exact, and taken in within a second. One centered column holds a
-name, three links, and four employer rows covering five roles. There is no prose, no imagery beyond
+name, three links, and five employer rows covering six roles. There is no prose, no imagery beyond
 employer marks, and no surface other than the page itself. Everything a visitor needs to judge Ali's
 path is in names, labels, and dates.
 
@@ -156,7 +156,7 @@ column is top-aligned with 96px of top padding and is never vertically centered.
 At default text size, the 48px header sits 24px above the link text. The `Experience` label
 starts 48px below the bottom of the link text line. The list starts 24px below the label.
 Single-position rows are 48px. The ABS group is 112px at
-768px and 1440px, 132px at 390px, and 152px at 320px because its first role wraps.
+390px and up, and 132px at 320px because its first role wraps.
 
 Each experience row is a 48 × 44 logo slot, a 16px gap, then a text block. In single-position rows,
 the date sits in its own right column from 640px up, centered against the company and role lines.
@@ -206,7 +206,7 @@ Single-position rows show a logo, company, role, and date.
 - **Logo:** grayscale employer mark, about 28px tall, centered in a 48 × 44 slot. The ABS mark is a
   mask filled with the primary text color so it reads on both pages.
 - **Text:** company in Title, role in Body (secondary), date in Body (muted), formatted
-  `2026 - Present` with a spaced hyphen.
+  `2027 - Present` with a spaced hyphen.
 - **States:** none. Rows are not interactive and have no hover surface.
 
 The ABS employer row groups its two positions under one company header. It uses one logo and a short

@@ -9,5 +9,19 @@
 		"not_found_handling": "404-page",
 		"run_worker_first": ["/"]
 	},
-	"routes": [{ "pattern": "www.alib.au", "custom_domain": true }]
+	"routes": [{ "pattern": "www.alib.au", "custom_domain": true }],
+	"env": {
+		"test": {
+			"name": "website-test",
+			"workers_dev": false,
+			"preview_urls": false,
+			"routes": [{ "pattern": "test.alib.au", "custom_domain": true }],
+			"assets": {
+				"directory": "./out",
+				"binding": "ASSETS",
+				"not_found_handling": "404-page",
+				"run_worker_first": ["/"]
+			}
+		}
+	}
 }

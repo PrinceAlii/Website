@@ -29,7 +29,7 @@ Deliberate differences from the reference:
 - The homepage link text starts 24px below the header at the default text size.
 - The reference always shows a moon icon. This site shows a sun in dark mode.
 - The reference name flip animation is not used. The name is static.
-- Ali has four experience rows. The ABS row holds two positions (section 5). This must not change the
+- Ali has five experience rows. The ABS row holds two positions (section 5). This must not change the
   layout.
 
 ## 2. Layout
@@ -42,9 +42,12 @@ LinkedIn  GitHub  Contact                           link targets, 44px
 36px
 EXPERIENCE                                          label, 20px
 24px
-[logo]  Company                                    ABS header, 44px
+[logo]  Macquarie                         2027 - Present
+        Cloud Engineer
+24px
+[logo]  ABS                                        ABS header, 44px
 12px
-        ●  Role                         2026 - Present  position, 20px
+        ●  Role                         2026 - 2027  position, 20px
 16px
         ●  Role                            2025 - 2026  position, 20px
 24px
@@ -64,13 +67,13 @@ EXPERIENCE                                          label, 20px
 | Name | 416 | 96 | 390.44 | 48 |
 | Link row | 416 | 156 | 608 | 44 |
 | `EXPERIENCE` | 416 | 236 | 608 | 20 |
-| Rows 1 to 4 | 416 | 280, 416, 488, 560 | 608 | 112, 48, 48, 48 |
-| Single-position text block (rows 2 to 4) | 480 | row top + 2 | - | - |
-| ABS logo center | 440 | 302 | - | - |
-| ABS dot centers | 440 | 346 and 382 | - | - |
-| ABS dates | right edge 1024 | center y 346 and 382 | - | 20 each |
+| Rows 1 to 5 | 416 | 280, 352, 488, 560, 632 | 608 | 48, 112, 48, 48, 48 |
+| Single-position text block (rows 1, 3 to 5) | 480 | row top + 2 | - | - |
+| ABS logo center | 440 | 374 | - | - |
+| ABS dot centers | 440 | 418 and 454 | - | - |
+| ABS dates | right edge 1024 | center y 418 and 454 | - | 20 each |
 
-ABS row (row 1) is 112px when both roles fit on one line: a 44px header, 12px, then two 20px
+ABS row (row 2) is 112px when both roles fit on one line: a 44px header, 12px, then two 20px
 positions with 16px between them. The group grows when a role wraps on a narrow viewport. Logo center
 and company center line up, and each dot centers on its role text block (see section 5).
 
@@ -90,14 +93,14 @@ and company center line up, and each dot centers on its role text block (see sec
 | Name | 24 | 104.39 | 253.78 | 31.20 |
 | Link row | 24 | 156 | 342 | 44 |
 | `EXPERIENCE` | 24 | 236 | 342 | 20 |
-| Rows 1 to 4 | 24 | 280, 436, 508, 580 | 342 | 132, 48, 48, 48 |
-| ABS header (row 1) | 24 | 280 | 342 | 44 |
-| ABS logo (row 1) | 24 | 280 (center y 302) | 48 | 44 |
-| ABS dots (row 1) | center x 48 | 356 and 402 | 8 | 8 each |
-| ABS role text area (row 1) | 88 | 336 and 392 | 278 | 40 and 20 |
-| ABS dates (row 1) | right edge 366 | center y 356 and 402 | - | 20 each |
-| Logo slot (rows 2 to 4) | 24 | row top + 2 | 48 | 44 |
-| Text block (rows 2 to 4) | 88 | row top + 2 | 278 | - |
+| Rows 1 to 5 | 24 | 280, 352, 488, 560, 632 | 342 | 48, 112, 48, 48, 48 |
+| ABS header (row 2) | 24 | 352 | 342 | 44 |
+| ABS logo (row 2) | 24 | 352 (center y 374) | 48 | 44 |
+| ABS dots (row 2) | center x 48 | 418 and 454 | 8 | 8 each |
+| ABS role text area (row 2) | 88 | 408 and 444 | 278 | 20 and 20 |
+| ABS dates (row 2) | right edge 366 | center y 418 and 454 | - | 20 each |
+| Logo slot (rows 1, 3 to 5) | 24 | row top + 2 | 48 | 44 |
+| Text block (rows 1, 3 to 5) | 88 | row top + 2 | 278 | - |
 
 320px viewport (content `x=24`, 272px wide):
 
@@ -107,11 +110,11 @@ and company center line up, and each dot centers on its role text block (see sec
 | Name | 24 | 107.20 | 208.23 | 25.59 |
 | Link row | 24 | 156 | 272 | 44 |
 | `EXPERIENCE` | 24 | 236 | 272 | 20 |
-| Rows 1 to 4 | 24 | 280, 456, 528, 620 | 272 | 152, 48, 68, 48 |
+| Rows 1 to 5 | 24 | 280, 352, 508, 580, 672 | 272 | 48, 132, 48, 68, 48 |
 | Text block | 88 | row top + 2 | 208 | - |
-| ABS positions (row 1) | 88 | 336 and 412 | 208 | 60 and 20 |
-| ABS dots (row 1) | center x 48 | 366 and 422 | 8 | 8 each |
-| ABS dates (row 1) | right edge 296 | center y 366 and 422 | - | 20 each |
+| ABS positions (row 2) | 88 | 408 and 464 | 208 | 40 and 20 |
+| ABS dots (row 2) | center x 48 | 428 and 474 | 8 | 8 each |
+| ABS dates (row 2) | right edge 296 | center y 428 and 474 | - | 20 each |
 
 `document.documentElement.scrollWidth` equals the viewport width at 320, 390, 768, and 1440.
 The tables assume a 16px browser font default. Below a 17rem-wide content column, the name can
@@ -187,14 +190,14 @@ earlier experiments:
 - Role: 14px/20px, weight 500, primary color. Date: 14px/20px, weight 400, muted color. No location,
   duration, or skills.
 - Below 360px the header shows the `shortCompany` label (`ABS`). From 360px up it shows the full name.
-- At 768px and 1440px, both role lines fit on one line and the group is 112px tall. At 390px the
-  first role wraps to two lines and the group is 132px tall. At 320px it wraps to three lines and the
-  group is 152px tall. The next row starts 24px below the group.
+- At 390px and up, both roles fit on one line and the group is 112px tall. At 320px the first role
+  wraps to two lines and the group is 132px tall. The next row starts 24px below the group.
 
 ## 6. Logos
 
-| File | Source (retrieved 9 October 2026) | Treatment |
+| File | Source | Treatment |
 | --- | --- | --- |
+| `public/logos/macquarie.svg` | [Official Macquarie logo](https://www.macquarie.com/assets/macq/site-wide-assets/common-icons/macquarie-logo.svg), emblem extracted 22 December 2026 | 28px mask with gray fills for both themes and the same hover colors as ABS. |
 | `public/logos/abs.svg` | Official inline SVG from https://www.abs.gov.au/ | White artwork on transparent. Used as a CSS mask, 36 × 32, filled with the primary text color. |
 | `public/logos/commbank.svg` | https://www.commbank.com.au/content/dam/commbank/commBank-logo.svg, unchanged | Grayscale, about 28px tall, `brightness-90` in light mode so both tones show. |
 | `public/logos/service-nsw.svg` | https://www.service.nsw.gov.au/themes/snsw_theme/images/servicensw-logo.svg, circular symbol extracted without the wordmark | Grayscale, about 28px tall. |
@@ -239,11 +242,11 @@ owners, identify employers only, and do not imply endorsement.
 | Field | Value | Where it appears |
 | --- | --- | --- |
 | Name | Ali Bonagdaran | Header `h1`, title |
-| Role | Graduate DevOps Engineer, Australian Bureau of Statistics | First row, JSON-LD |
+| Role | Cloud Engineer, Macquarie | First row, JSON-LD |
 | Location | Sydney, NSW | Data only |
 | Email | `alibonagdaran@gmail.com` | Only the `Contact` href |
 | Site URL | `https://www.alib.au` | Metadata, sitemap, JSON-LD |
-| Description | Graduate DevOps Engineer at the Australian Bureau of Statistics. Sydney-based, focused on cloud platforms and developer tooling. | Meta description only |
+| Description | Cloud Engineer at Macquarie. Sydney-based, focused on cloud platforms and developer tooling. | Meta description only |
 
 | Label | Destination | Opens |
 | --- | --- | --- |
@@ -255,10 +258,11 @@ New-tab links use `target="_blank"` and `rel="noopener noreferrer"`. `Contact` h
 
 | # | Company | Phone label | Role | Dates | Display | Logo |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Australian Bureau of Statistics | ABS | Graduate DevOps Engineer; Cadet, DevOps | 2026-02 to Present; 2025-03 to 2026-02 | 2026 - Present; 2025 - 2026 | `abs` |
-| 2 | Commonwealth Bank of Australia | CommBank | Business Banking Associate | 2024-11 to 2025-06 | 2024 - 2025 | `commbank` |
-| 3 | Service NSW | Service NSW | Customer & Digital Service Representative | 2023-03 to 2024-11 | 2023 - 2024 | `service-nsw` |
-| 4 | McDonald's | McDonald's | Crew Member | 2019-08 to 2023-03 | 2019 - 2023 | `mcdonalds` |
+| 1 | Macquarie | Macquarie | Cloud Engineer | 2027-01 to Present | 2027 - Present | `macquarie` |
+| 2 | Australian Bureau of Statistics | ABS | Graduate DevOps Engineer; Cadet, DevOps | 2026-02 to 2027-01; 2025-03 to 2026-02 | 2026 - 2027; 2025 - 2026 | `abs` |
+| 3 | Commonwealth Bank of Australia | CommBank | Business Banking Associate | 2024-11 to 2025-06 | 2024 - 2025 | `commbank` |
+| 4 | Service NSW | Service NSW | Customer & Digital Service Representative | 2023-03 to 2024-11 | 2023 - 2024 | `service-nsw` |
+| 5 | McDonald's | McDonald's | Crew Member | 2019-08 to 2023-03 | 2019 - 2023 | `mcdonalds` |
 
 Each row shows company, role, and date only. The ABS row is the grouped timeline in section 5. Locations, highlights, and skills stay in the data.
 
@@ -270,7 +274,7 @@ Data that is not rendered:
 - `src/data/achievements.ts`: 2nd in NSW IPT (2022 HSC) and an in-progress AWS certification.
 
 The complete visible text of the main page is the name, the three link labels, `Experience`, and the
-four company labels, five role titles, and date ranges.
+five company labels, six role titles, and date ranges.
 
 ## 9. Metadata and assets
 

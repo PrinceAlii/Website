@@ -7,7 +7,7 @@ in `README.md`.
 ## Project
 
 Ali Bonagdaran's personal website at `https://www.alib.au`: one static page with a name, a theme
-toggle, three links, an `Experience` label, and four experience rows. The ABS row holds two
+toggle, three links, an `Experience` label, and five experience rows. The ABS row holds two
 positions.
 
 The layout follows [andrewqu.com](https://www.andrewqu.com/). Match its spacing, typography, and
@@ -31,7 +31,7 @@ Structure:
 - Exactly three links, in this order: `LinkedIn`, `GitHub`, `Contact`. `Contact` is a
   same-tab `mailto:` link and the only email entry point. The other three open in a new tab. Never
   print the email address as page text.
-- Then the `Experience` label and four experience rows, newest first. The page ends after the last
+- Then the `Experience` label and five experience rows, newest first. The page ends after the last
   row.
 - No projects section. No footer, navigation, bio, avatar, contact block, cards, borders, separators,
   extra links, or extra sections.
@@ -50,7 +50,7 @@ Content:
   assets into any served file or metadata.
 - Phones show the `shortCompany` labels (`ABS`, `CommBank`). Desktop shows full company names. Do
   not change this without retesting every row at 320px and 390px.
-- Dates read `2026 - Present` or `2025 - 2026`, with a spaced hyphen. The data keeps ISO year-month
+- Dates read `2027 - Present` or `2026 - 2027`, with a spaced hyphen. The data keeps ISO year-month
   dates, and the year range is formatted at render time.
 - Employer logos come only from `public/logos/`. Record the source of any new logo in
   `specs/SPEC.md`.
@@ -128,8 +128,7 @@ For any visual change, inspect 1440, 768, 390, and 320 (each 1000px tall) in lig
 fonts load, and run the checks in `specs/ACCEPTANCE.md`. At minimum confirm:
 
 - The header is 48px and the name does not wrap.
-- Vertical positions and row pitch match the spec. The ABS group is 112px at 768 and 1440, 132px at
-  390, and 152px at 320. Other rows are 48px at 768, 390, and 1440. At 320 the Service NSW row is
+- Vertical positions and row pitch match the spec. The ABS group is 112px at 390, 768, and 1440, and 132px at 320. Other rows are 48px at 768, 390, and 1440. At 320 the Service NSW row is
   68px.
 - Dates in all rows line up on one right edge. ABS dates share a row with their roles, and each dot
   centers on its role text block.

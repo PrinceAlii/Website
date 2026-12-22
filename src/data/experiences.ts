@@ -1,4 +1,4 @@
-export type LogoKind = "abs" | "commbank" | "service-nsw" | "mcdonalds";
+export type LogoKind = "macquarie" | "abs" | "commbank" | "service-nsw" | "mcdonalds";
 
 // One employer can hold several positions, newest first. Each position has its own dates.
 export type Position = {
@@ -12,7 +12,7 @@ export type Position = {
 export type Experience = {
 	company: string;
 	shortCompany?: string;
-	location: string;
+	location?: string;
 	logo: LogoKind;
 	positions: readonly Position[];
 };
@@ -20,6 +20,19 @@ export type Experience = {
 // Newest first. Dates are "YYYY-MM" or "Present"; the page shows years only. Highlights and skills
 // are kept as data and not rendered.
 export const experiences: readonly Experience[] = [
+	{
+		company: "Macquarie",
+		logo: "macquarie",
+		positions: [
+			{
+				role: "Cloud Engineer",
+				startDate: "2027-01",
+				endDate: "Present",
+				highlights: [],
+				skills: [],
+			},
+		],
+	},
 	{
 		company: "Australian Bureau of Statistics",
 		shortCompany: "ABS",
@@ -29,7 +42,7 @@ export const experiences: readonly Experience[] = [
 			{
 				role: "Graduate DevOps Engineer",
 				startDate: "2026-02",
-				endDate: "Present",
+				endDate: "2027-01",
 				highlights: [
 					"Own the day-to-day operation and ongoing development of the Coder Cloud Development Environment on AWS, supporting around 250 daily active users across ECS, EC2 workspace instances, RDS PostgreSQL, and an Application Load Balancer.",
 					"Administer and upgrade a self-managed Artifactory deployment on EKS, including Helm chart upgrades, Kubernetes cluster maintenance, and container troubleshooting.",
@@ -134,6 +147,6 @@ export const experiences: readonly Experience[] = [
 	},
 ];
 
-// "2026 - Present", with a spaced hyphen.
+// "2027 - Present", with a spaced hyphen.
 export const formatPeriod = ({ startDate, endDate }: Position): string =>
 	`${startDate.slice(0, 4)} - ${endDate === "Present" ? endDate : endDate.slice(0, 4)}`;

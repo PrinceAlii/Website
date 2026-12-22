@@ -5,14 +5,14 @@ numbers below point there.
 
 ## Structure and content
 
-- [ ] Exactly one `h1` (`Ali Bonagdaran`), one `h2` (`Experience`), and four `h3` elements.
+- [ ] Exactly one `h1` (`Ali Bonagdaran`), one `h2` (`Experience`), and five `h3` elements.
 - [ ] Exactly three links in the link row, in order, with the destinations and tab behavior in
       section 8.
 - [ ] No `nav`, `footer`, projects, about, skills, education, achievements, or contact section. Nothing
-      follows the fourth row.
-- [ ] The only images are the four employer logos.
+      follows the fifth row.
+- [ ] The only images are the five employer logos.
 - [ ] Visible text is exactly the list at the end of section 8. The email address is not visible.
-- [ ] Dates read `2026 - Present`, `2025 - 2026`, `2024 - 2025`, `2023 - 2024`, `2019 - 2023`.
+- [ ] Dates read `2027 - Present`, `2026 - 2027`, `2025 - 2026`, `2024 - 2025`, `2023 - 2024`, `2019 - 2023`.
 - [ ] No reference content in served files. This must return no matches:
 
 ```bash
@@ -38,8 +38,8 @@ At 1440, 768, 390, and 320 wide, 1000 tall:
       truncates or wraps (each `h3` is one 24px line with `scrollWidth` equal to `clientWidth`).
 - [ ] Hovering a grayscale logo shows its full color. The logo box background does not change. The
       ABS mark turns navy (light) or light blue (dark) on hover, and fades back when the pointer leaves.
-- [ ] At 1440 and 768 the ABS row is 112px. At 390 it is 132px, and the other rows are 48px. At 320
-      the ABS row is 152px, Service NSW is 68px, and the other rows are 48px. No text is clipped.
+- [ ] At 390, 768, and 1440 the ABS row is 112px and the other rows are 48px. At 320
+      the ABS row is 132px, Service NSW is 68px, and the other rows are 48px. No text is clipped.
 - [ ] ABS geometry matches section 5 at 320, 390, 768, and 1440 in both themes: the header center
       equals the logo center; dot centers equal the logo center x and the role text block's vertical
       center; each date shares its role's vertical center and ends at the same right edge as the other
@@ -61,7 +61,7 @@ At 1440, 768, 390, and 320 wide, 1000 tall:
 ## Links, assets, and SEO (sections 8 and 9)
 
 - [ ] `/resume.pdf`, `/og.png` (1200 × 630), `/favicon.svg`, `/robots.txt`, `/sitemap.xml`, and all
-      four `/logos/*.svg` return 200.
+      five `/logos/*.svg` return 200.
 - [ ] The ABS mask and the grayscale logos are legible in both themes.
 - [ ] Title, meta description, canonical `https://www.alib.au/`, `og:url`, `og:title`,
       `og:description`, `og:image`, `twitter:card`, and both `theme-color` values are present.

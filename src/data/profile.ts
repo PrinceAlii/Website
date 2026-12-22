@@ -5,13 +5,13 @@ const email = "alibonagdaran@gmail.com";
 
 export const profile = {
 	name: "Ali Bonagdaran",
-	role: "Graduate DevOps Engineer",
-	company: "Australian Bureau of Statistics",
+	role: "Cloud Engineer",
+	company: "Macquarie",
 	location: "Sydney, NSW",
 	email,
 	siteUrl: "https://www.alib.au",
 	description:
-		"Graduate DevOps Engineer at the Australian Bureau of Statistics. Sydney-based, focused on cloud platforms and developer tooling.",
+		"Cloud Engineer at Macquarie. Sydney-based, focused on cloud platforms and developer tooling.",
 	links: [
 		{
 			label: "LinkedIn",

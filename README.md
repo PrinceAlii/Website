@@ -32,7 +32,9 @@ agents read `AGENTS.md`.
 
 ## Deployment
 
-Pushing to `main` deploys. There is no local deploy step.
+Pushing to `main` deploys production. The `develop` branch is the source for the separate
+test Worker at `https://test.alib.au`. The Wrangler test deploy command is
+`corepack pnpm exec wrangler deploy --env test` after `corepack pnpm build`.
 
 - Hosting is Cloudflare Workers static assets. Cloudflare Workers Builds deploys the Worker `website`
   from the GitHub repo `PrinceAlii/Website`, branch `main`, running `pnpm run build` then

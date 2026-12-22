@@ -12,15 +12,15 @@ const imageLogos = {
 } as const;
 
 export function CompanyLogo({ kind }: { kind: LogoKind }) {
-	if (kind === "abs") {
+	if (kind === "abs" || kind === "macquarie") {
 		// The artwork has a transparent background. Used as a mask, its fill is the color of the mark.
 		// Resting it is gray, and on hover it turns to a navy (light) or light blue (dark). The fill
 		// changes, the box does not.
-		const mask = "url(/logos/abs.svg) center / contain no-repeat";
+		const mask = `url(/logos/${kind}.svg) center / contain no-repeat`;
 		return (
 			<span
 				aria-hidden="true"
-				className="block h-8 w-9 bg-gray-500 transition-colors duration-300 hover:bg-blue-900 dark:bg-gray-400 dark:hover:bg-blue-300"
+				className={`block ${kind === "abs" ? "h-8 w-9" : "size-7"} bg-gray-500 transition-colors duration-300 hover:bg-blue-900 dark:bg-gray-400 dark:hover:bg-blue-300`}
 				style={{ mask, WebkitMask: mask }}
 			/>
 		);

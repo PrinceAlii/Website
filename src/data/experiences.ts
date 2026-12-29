@@ -21,7 +21,8 @@ export type Experience = {
 // are kept as data and not rendered.
 export const experiences: readonly Experience[] = [
 	{
-		company: "Macquarie",
+		company: "Macquarie Group",
+		shortCompany: "Macquarie",
 		logo: "macquarie",
 		positions: [
 			{

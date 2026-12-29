@@ -6,8 +6,10 @@ numbers below point there.
 ## Structure and content
 
 - [ ] Exactly one `h1` (`Ali Bonagdaran`), one `h2` (`Experience`), and five `h3` elements.
-- [ ] Exactly three links in the link row, in order, with the destinations and tab behavior in
+- [ ] Exactly three profile links in the link row, in order, with the destinations and tab behavior in
       section 8.
+- [ ] The Macquarie Group, ABS, and CommBank logos link to the destinations in section 8, open in
+      new tabs, and have accessible names.
 - [ ] No `nav`, `footer`, projects, about, skills, education, achievements, or contact section. Nothing
       follows the fifth row.
 - [ ] The only images are the five employer logos.
@@ -38,6 +40,7 @@ At 1440, 768, 390, and 320 wide, 1000 tall:
       truncates or wraps (each `h3` is one 24px line with `scrollWidth` equal to `clientWidth`).
 - [ ] Hovering a grayscale logo shows its full color. The logo box background does not change. The
       ABS mark turns navy (light) or light blue (dark) on hover, and fades back when the pointer leaves.
+      The Macquarie mark is black in light mode and white in dark mode.
 - [ ] At 390, 768, and 1440 the ABS row is 112px and the other rows are 48px. At 320
       the ABS row is 132px, Service NSW is 68px, and the other rows are 48px. No text is clipped.
 - [ ] ABS geometry matches section 5 at 320, 390, 768, and 1440 in both themes: the header center
@@ -70,10 +73,11 @@ At 1440, 768, 390, and 320 wide, 1000 tall:
 
 ## Accessibility (section 10)
 
-- [ ] Main page tab order is toggle, `LinkedIn`, `GitHub`, `Contact`. On the 404 page, the toggle
-      comes before `Back home`. Every focus outline shows.
+- [ ] Main page tab order is toggle, `LinkedIn`, `GitHub`, `Contact`, then the linked employer logos
+      in experience order. On the 404 page, the toggle comes before `Back home`. Every focus outline shows.
 - [ ] The name has no `aria-label`. The list is labelled by the `Experience` heading.
-- [ ] Logos have empty alt text, and each company name is exposed once.
+- [ ] Logo images have empty alt text. Linked logos have accessible names, and each company heading is
+      exposed once.
 - [ ] Contrast meets WCAG AA. The page is readable and navigable with JavaScript off.
 
 ## 404 page (section 11)

@@ -42,7 +42,7 @@ LinkedIn  GitHub  Contact                           link targets, 44px
 36px
 EXPERIENCE                                          label, 20px
 24px
-[logo]  Macquarie                         2027 - Present
+[logo]  Macquarie Group                   2027 - Present
         Cloud Engineer
 24px
 [logo]  ABS                                        ABS header, 44px
@@ -197,7 +197,7 @@ earlier experiments:
 
 | File | Source | Treatment |
 | --- | --- | --- |
-| `public/logos/macquarie.svg` | [Official Macquarie logo](https://www.macquarie.com/assets/macq/site-wide-assets/common-icons/macquarie-logo.svg), emblem extracted 22 December 2026 | 28px mask with gray fills for both themes and the same hover colors as ABS. |
+| `public/logos/macquarie.svg` | [Official Macquarie logo](https://www.macquarie.com/assets/macq/site-wide-assets/common-icons/macquarie-logo.svg), emblem extracted 22 December 2026 | 28px mask, black in light mode and white in dark mode. |
 | `public/logos/abs.svg` | Official inline SVG from https://www.abs.gov.au/ | White artwork on transparent. Used as a CSS mask, 36 × 32, filled with the primary text color. |
 | `public/logos/commbank.svg` | https://www.commbank.com.au/content/dam/commbank/commBank-logo.svg, unchanged | Grayscale, about 28px tall, `brightness-90` in light mode so both tones show. |
 | `public/logos/service-nsw.svg` | https://www.service.nsw.gov.au/themes/snsw_theme/images/servicensw-logo.svg, circular symbol extracted without the wordmark | Grayscale, about 28px tall. |
@@ -206,7 +206,12 @@ earlier experiments:
 Hover: each grayscale logo shows its full color while the pointer is over it, using
 `hover:grayscale-0 hover:brightness-100` inside `(hover: hover)`, with a 300ms transition. Only the
 filter changes. The logo box and its background stay the same. The ABS mark rests gray and turns navy
-(light) or light blue (dark) on hover, with the same 300ms transition.
+(light) or light blue (dark) on hover, with the same 300ms transition. The Macquarie mark stays black
+in light mode and white in dark mode.
+
+The Macquarie Group, ABS, and CommBank logo marks link to their employer websites. They open in a new
+tab, include an accessible name, and have a 44 × 44px focus target. Other employer marks are not
+links.
 
 Logos use `alt=""` because the company name sits next to them. They remain trademarks of their
 owners, identify employers only, and do not imply endorsement.
@@ -242,11 +247,11 @@ owners, identify employers only, and do not imply endorsement.
 | Field | Value | Where it appears |
 | --- | --- | --- |
 | Name | Ali Bonagdaran | Header `h1`, title |
-| Role | Cloud Engineer, Macquarie | First row, JSON-LD |
+| Role | Cloud Engineer, Macquarie Group | First row, JSON-LD |
 | Location | Sydney, NSW | Data only |
 | Email | `alibonagdaran@gmail.com` | Only the `Contact` href |
 | Site URL | `https://www.alib.au` | Metadata, sitemap, JSON-LD |
-| Description | Cloud Engineer at Macquarie. Sydney-based, focused on cloud platforms and developer tooling. | Meta description only |
+| Description | Cloud Engineer at Macquarie Group. Sydney-based, focused on cloud platforms and developer tooling. | Meta description only |
 
 | Label | Destination | Opens |
 | --- | --- | --- |
@@ -254,11 +259,17 @@ owners, identify employers only, and do not imply endorsement.
 | GitHub | `https://github.com/PrinceAlii` | New tab |
 | Contact | `mailto:alibonagdaran@gmail.com` | Same tab |
 
+| Employer logo | Destination | Opens |
+| --- | --- | --- |
+| Macquarie Group | `https://www.macquarie.com` | New tab |
+| ABS | `https://www.abs.gov.au` | New tab |
+| CommBank | `https://www.cba.com.au` | New tab |
+
 New-tab links use `target="_blank"` and `rel="noopener noreferrer"`. `Contact` has neither.
 
 | # | Company | Phone label | Role | Dates | Display | Logo |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Macquarie | Macquarie | Cloud Engineer | 2027-01 to Present | 2027 - Present | `macquarie` |
+| 1 | Macquarie Group | Macquarie | Cloud Engineer | 2027-01 to Present | 2027 - Present | `macquarie` |
 | 2 | Australian Bureau of Statistics | ABS | Graduate DevOps Engineer; Cadet, DevOps | 2026-02 to 2027-01; 2025-03 to 2026-02 | 2026 - 2027; 2025 - 2026 | `abs` |
 | 3 | Commonwealth Bank of Australia | CommBank | Business Banking Associate | 2024-11 to 2025-06 | 2024 - 2025 | `commbank` |
 | 4 | Service NSW | Service NSW | Customer & Digital Service Representative | 2023-03 to 2024-11 | 2023 - 2024 | `service-nsw` |

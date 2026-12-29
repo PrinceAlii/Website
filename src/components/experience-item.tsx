@@ -20,7 +20,7 @@ export function ExperienceItem({ experience }: { experience: Experience }) {
 			<li>
 				<div className="experience-employer flex min-h-11 items-center gap-4">
 					<div className="flex h-11 w-[48px] shrink-0 items-center justify-center">
-						<CompanyLogo kind={experience.logo} />
+						<CompanyLogo company={experience.company} kind={experience.logo} />
 					</div>
 					<h3 className="min-w-0 font-medium leading-6 text-gray-900 [overflow-wrap:anywhere] dark:text-gray-100">
 						{/* The full name needs about 228px at 16px, which fits from 360px up. Below that it wraps. */}
@@ -75,7 +75,7 @@ export function ExperienceItem({ experience }: { experience: Experience }) {
 	return (
 		<li className="experience-employer flex items-center gap-4 py-0.5">
 			<div className="flex h-11 w-[48px] shrink-0 items-center justify-center">
-				<CompanyLogo kind={experience.logo} />
+				<CompanyLogo company={experience.company} kind={experience.logo} />
 			</div>
 			<div className="experience-details grid min-w-0 flex-1 grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 [overflow-wrap:anywhere]">
 				<h3 className="col-start-1 row-start-1 font-medium text-gray-900 dark:text-gray-100">
